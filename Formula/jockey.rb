@@ -1,7 +1,8 @@
 class Jockey < Formula
   desc "TUI that orchestrates Codex, Claude Code and Grok coding agents"
   homepage "https://github.com/lorenzopi/jockey"
-  url "https://github.com/lorenzopi/jockey.git",
+  url "ssh://git@github.com/lorenzopi/jockey.git",
+      using:    :git,
       tag:      "v0.1.8",
       revision: "c85b3861853f07fb2bb2b7d73d8d909371d4e265"
   license "MIT"
