@@ -3,8 +3,8 @@ class Jockey < Formula
   homepage "https://github.com/lorenzopi/jockey"
   url "ssh://git@github.com/lorenzopi/jockey.git",
       using:    :git,
-      tag:      "v0.1.8",
-      revision: "c85b3861853f07fb2bb2b7d73d8d909371d4e265"
+      tag:      "v0.1.9",
+      revision: "bbbc9e2b6ffa8b8fcb8981396642ff9339430b78"
   license "MIT"
   head "https://github.com/lorenzopi/jockey.git", branch: "main"
 
